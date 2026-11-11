@@ -1,0 +1,139 @@
+{
+  "chapter": 13,
+  "title": "Adaptive Learning Coach",
+  "concept": "Prompt Engineering for MCP Servers",
+  "domain": "Education",
+  "policy": "Version and review prompts guard against prompt injection in retrieved course content separate instruction from learner data.",
+  "entities": [
+    "Course",
+    "objective",
+    "learner level",
+    "concept",
+    "prompt version",
+    "feedback"
+  ],
+  "capabilities": [
+    {
+      "name": "course_prompts",
+      "description": "Course prompts",
+      "server": "primary"
+    },
+    {
+      "name": "learning_objective_resources",
+      "description": "learning objective resources",
+      "server": "primary"
+    },
+    {
+      "name": "quiz_generation_request",
+      "description": "quiz-generation request",
+      "server": "primary"
+    },
+    {
+      "name": "feedback_workflow",
+      "description": "feedback workflow",
+      "server": "primary"
+    }
+  ],
+  "servers": [
+    "primary"
+  ],
+  "read_only": false,
+  "workflow": "education-review",
+  "records": [
+    {
+      "id": "723a1576-3ffe-483f-bc24-d19dc39167a6",
+      "workspace": "workspace-east",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Course / synthetic alpha",
+      "kind": "Course",
+      "data": {
+        "course": "Bounded MCP engineering",
+        "objective": "Explain a tool authority boundary"
+      }
+    },
+    {
+      "id": "e7a4bcad-a86c-4f52-9029-bb7959088c4e",
+      "workspace": "workspace-east",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Course / synthetic beta",
+      "kind": "Course",
+      "data": {
+        "course": "Bounded MCP engineering",
+        "objective": "Explain a tool authority boundary"
+      }
+    },
+    {
+      "id": "25d8e8c8-dde3-4153-a673-b30951763cfa",
+      "workspace": "workspace-west",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Course / synthetic alpha",
+      "kind": "Course",
+      "data": {
+        "course": "Bounded MCP engineering",
+        "objective": "Explain a tool authority boundary"
+      }
+    },
+    {
+      "id": "10bae4aa-825c-4971-b15a-7bebd212f2bb",
+      "workspace": "workspace-west",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Course / synthetic beta",
+      "kind": "Course",
+      "data": {
+        "course": "Bounded MCP engineering",
+        "objective": "Explain a tool authority boundary"
+      }
+    }
+  ],
+  "example_parameters": {
+    "level": "foundation"
+  },
+  "denied_parameters": null,
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "level": {
+        "type": "string",
+        "default": "foundation",
+        "maxLength": 1000,
+        "enum": [
+          "foundation",
+          "intermediate",
+          "advanced"
+        ]
+      }
+    },
+    "additionalProperties": false
+  },
+  "record_schema": {
+    "type": "object",
+    "properties": {
+      "course": {
+        "type": "string"
+      },
+      "objective": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "course",
+      "objective"
+    ]
+  },
+  "ui_port": 5186,
+  "api_port": 8013,
+  "accent": "#9d4c32",
+  "personas": [
+    "Learner",
+    "instructor",
+    "learning designer"
+  ],
+  "limitations": [
+    "Synthetic fixtures only; no external-system operation, professional decision or compliance certification.",
+    "Public local demo identities are not production authentication."
+  ]
+}

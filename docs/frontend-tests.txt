@@ -1,0 +1,15 @@
+
+> mcp-ch13-adaptive-learning-coach@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /tmp/chapter-frontend-QjOE1N
+
+ ✓ src/WorkflowLifecycle.test.tsx (2 tests) 80ms
+ ✓ src/learning.test.tsx (10 tests) 243ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  16:57:05
+   Duration  887ms (environment 38%, tests 23%, transform 17%, setup 13%, import 8%)
+
